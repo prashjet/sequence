@@ -1,5 +1,6 @@
 import numpy as np
 
+
 def even(n):
     """The first n non-negative evenm integers as floats.
 
@@ -9,7 +10,7 @@ def even(n):
     Returns:
         numpy.array: One dimensional array starting at 0, up to the n'th even integer.
     """
-    return 2.*np.arange(n)
+    return 2.0 * np.arange(n)
 
 
 def geometric(n, start=1.0, ratio=2.0):
@@ -31,7 +32,7 @@ def geometric(n, start=1.0, ratio=2.0):
     Raises:
         TypeError: If n is not a Python int, or is a bool.
         ValueError: If n is negative.
-    
+
     Examples:
         >>> geometric(4)
         [1.0, 2.0, 4.0, 8.0]
@@ -44,14 +45,14 @@ def geometric(n, start=1.0, ratio=2.0):
     return [start * ratio**k for k in range(n)]
 
 
-def fibonacci(n):
+def fibonacci(n: int) -> list[int]:
     """Return the first n Fibonacci numbers, starting with 0 and 1.
 
     Args:
-        n (int): Number of terms; a non-negative Python integer, excluding bool.
+        n: Number of terms; a non-negative Python integer, excluding bool.
 
     Returns:
-        list: The first n terms, or an empty list when n is zero.
+        The first n terms, or an empty list when n is zero.
 
     Raises:
         TypeError: If n is not a Python int or is a bool.

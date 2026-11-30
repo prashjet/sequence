@@ -1,6 +1,8 @@
-from hypothesis import given, strategies as st
+from hypothesis import given
+from hypothesis import strategies as st
 
 from sequence import fibonacci
+
 
 @given(st.integers(min_value=2, max_value=100))
 def test_fibonacci_recurrence(n):
