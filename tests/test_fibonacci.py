@@ -2,6 +2,8 @@ import pytest
 
 from sequence import fibonacci
 
+import math
+
 def test_first_six_terms():
     assert fibonacci(6) == [0, 1, 1, 2, 3, 5]
 
