@@ -25,7 +25,7 @@ Start with five non-negative even numbers::
 
 Expected output::
 
-    [0. 2. 4. 6. 8.]
+    [0.0, 2.0, 4.0, 6.0, 8.0]
 
 The sequence starts at zero; five is the number of values, not the endpoint.
 

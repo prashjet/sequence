@@ -1,40 +1,45 @@
-import numpy as np
+"""Generate even, geometric, and Fibonacci sequences."""
 
-def even(n):
-    """The first n non-negative evenm integers as floats.
+
+def even(n: int) -> list[float]:
+    """Return the first n non-negative even integers as floats.
 
     Args:
-        n (int): Number of values that will be output.
+        n: Number of values to generate.
 
     Returns:
-        numpy.array: One dimensional array starting at 0, up to the n'th even integer.
+        A list starting at zero and increasing by two, or an empty list
+        when n is zero or negative.
+
+    Examples:
+        >>> even(4)
+        [0.0, 2.0, 4.0, 6.0]
     """
-    return 2.*np.arange(n)
+    return [2.0 * k for k in range(n)]
 
 
-def geometric(n, start=1.0, ratio=2.0):
-    """Return the first n non-negative even numbers as floats.
-
-    From a given start values and ratio between successivt terms, we use a list iterator
-    to generate a geometric sequence.
+def geometric(n: int, start: float = 1.0, ratio: float = 2.0) -> list[int | float]:
+    """Return the first n terms of a geometric sequence.
 
     Args:
-        n (int): Number of terms. Must be non-negative; bool is rejected.
-        start (int or float): First term. Defaults to 1.0.
-        ratio (int or float): Multiplier between terms. Defaults to 2.0.
+        n: Number of terms, as a non-negative Python integer excluding bool.
+        start: First term.
+        ratio: Multiplier between consecutive terms.
 
     Returns:
-        list: First n terms, starting with start at exponent zero.
-        Empty when n is zero. Element types depend on start and ratio;
-        integer arguments can produce integers.
+        Terms calculated as start times ratio raised to each power from zero
+        through n minus one. The list is empty when n is zero. Terms are
+        integers when both start and ratio are integers, and floats otherwise.
 
     Raises:
         TypeError: If n is not a Python int, or is a bool.
         ValueError: If n is negative.
-    
+
     Examples:
         >>> geometric(4)
         [1.0, 2.0, 4.0, 8.0]
+        >>> geometric(4, start=1, ratio=2)
+        [1, 2, 4, 8]
     """
     if not isinstance(n, int) or isinstance(n, bool):
         raise TypeError("n must be an integer.")
@@ -44,14 +49,15 @@ def geometric(n, start=1.0, ratio=2.0):
     return [start * ratio**k for k in range(n)]
 
 
-def fibonacci(n):
+def fibonacci(n: int) -> list[int]:
     """Return the first n Fibonacci numbers, starting with 0 and 1.
 
     Args:
-        n (int): Number of terms; a non-negative Python integer, excluding bool.
+        n: Number of terms, as a non-negative Python integer excluding bool.
 
     Returns:
-        list: The first n terms, or an empty list when n is zero.
+        A list of the first n integers in the sequence, or an empty list
+        when n is zero.
 
     Raises:
         TypeError: If n is not a Python int or is a bool.

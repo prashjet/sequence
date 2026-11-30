@@ -28,8 +28,13 @@ This installs the package in editable mode, along with its runtime
 and development dependencies. Changes to files in `src/sequence/`
 take effect without reinstalling.
 
-To try your changes:
+### Pre-PR checks
 
-```sh
-uv run python -c "from sequence import even; print(even(10))"
-```
+Before opening or updating a pull request, run the following script
+from the root of the repository:
+
+`./scripts/pre_pr_check.sh`
+
+This script 1. formats the code, 2. runs the linter and applies automatic fixes, 3. runs the type checker, 4. runs the test suite, including doctests, and 5. builds the documentation.
+
+Before submitting your pull request, ensure that all checks pass, and review and commit any changes made by the script.
