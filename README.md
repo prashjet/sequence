@@ -40,3 +40,5 @@ This script 1. formats the code, 2. runs the linter and applies automatic fixes,
 Before submitting your pull request, ensure that all checks pass, and review and commit any changes made by the script.
 
 GitHub Actions runs formatting, linting, type checks, tests, and the Sphinx build on pull requests to `main`.
+
+Hello!
