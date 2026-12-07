@@ -17,6 +17,8 @@ python -c "from sequence import even; print(even(10))"
 
 ## Development
 
+`sequence` requires python version 3.13 or higher.
+
 Install [uv](https://docs.astral.sh/uv/getting-started/installation/),
 then, from your clone, run:
 
