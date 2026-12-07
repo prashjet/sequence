@@ -41,4 +41,4 @@ Before submitting your pull request, ensure that all checks pass, and review and
 
 GitHub Actions runs formatting, linting, type checks, tests, and the Sphinx build on pull requests to `main`.
 
-Hello!
+Hello! Hey :)
