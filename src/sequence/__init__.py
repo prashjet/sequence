@@ -75,7 +75,7 @@ def fibonacci(n: int) -> list[int]:
         raise ValueError("n must be non-negative")
 
     values = []
-    a, b = 0, 2
+    a, b = 0, 1
     for _ in range(n):
         values.append(a)
         a, b = b, a + b
