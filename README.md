@@ -38,3 +38,5 @@ from the root of the repository:
 This script 1. formats the code, 2. runs the linter and applies automatic fixes, 3. runs the type checker, 4. runs the test suite, including doctests, and 5. builds the documentation.
 
 Before submitting your pull request, ensure that all checks pass, and review and commit any changes made by the script.
+
+GitHub Actions runs formatting, linting, type checks, tests, and the Sphinx build on pull requests to `main`.
